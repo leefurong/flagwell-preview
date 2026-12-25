@@ -8,7 +8,7 @@
 <link rel="canonical" href="https://www.flag-well.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Flagwell">
-<meta property="og:title" content="Flagwell — Custom flags, banners &amp; displays, quoted in 24 hours">
+<meta property="og:title" content="Flagwell — Custom flags, banners &amp; displays at factory pricing">
 <meta property="og:description" content="Owner-run from Changzhou, China — custom flags, banners, table covers, tents and trade-show displays for distributors, sign shops and event companies. Quotes within 24 hours, 7 days a week.">
 <meta property="og:url" content="https://www.flag-well.com/">
 <meta property="og:image" content="https://www.flag-well.com/assets/hero-flags.jpg">
@@ -78,6 +78,9 @@ nav{position:sticky;top:0;z-index:40;background:#faf8f2f5;backdrop-filter:blur(1
 .actions{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
 .actions .textlink{border-bottom:0;padding-bottom:0}
 .hero .fine{margin-top:18px;font-size:12.5px;color:var(--muted)}
+.promises{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px;border-top:1px solid var(--line);padding-top:16px}
+.prom b{display:block;font-family:var(--serif);font-weight:400;font-size:17px;letter-spacing:-.01em;line-height:1.2;margin-bottom:4px;white-space:nowrap}
+.prom span{display:block;font-size:12px;line-height:1.5;color:var(--muted)}
 .heroart{position:relative}
 .arch{position:relative;overflow:hidden;aspect-ratio:.98;border-radius:50% 50% 6px 6px / 33% 33% 6px 6px;background:#c7dcd6}
 .arch img{width:100%;height:100%;object-fit:cover;object-position:50% 42%}
@@ -245,10 +248,11 @@ footer .brand .brandsub{color:#96b2a8}
   .foot>div:first-child{grid-column:1/-1}
 }
 @media(max-width:640px){
-  h1{font-size:clamp(40px,11.4vw,58px)}
+  h1{font-size:clamp(36px,10.6vw,54px)}
   h2{font-size:clamp(32px,9vw,44px)}
   .section{padding:64px 0}
   .topbar{font-size:10.5px;padding:8px 10px;letter-spacing:.03em}
+  .tbhide{display:none}
   .navin{height:72px;gap:8px}
   .navlinks{top:72px}
   .wordmark{font-size:26px}
@@ -256,6 +260,9 @@ footer .brand .brandsub{color:#96b2a8}
   .navin .btn{padding:10px 14px;font-size:12.5px}
   .menu{padding:4px 2px}
   .hero .lead{font-size:16px;margin:20px 0 24px}
+  .promises{grid-template-columns:1fr;gap:10px;margin-top:24px;padding-top:14px}
+  .prom{display:flex;gap:9px;align-items:baseline}
+  .prom b{flex:none;font-size:16px;margin-bottom:0}
   .actions{gap:18px}
   .btn{padding:14px 19px}
   .seal{width:82px;height:82px;left:-10px;bottom:44px}
@@ -286,7 +293,7 @@ footer .brand .brandsub{color:#96b2a8}
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="topbar"><b>Changzhou, China</b> &nbsp;·&nbsp; Quotes within 24 hours, 7 days a week &nbsp;·&nbsp; FOB or DDP</div>
+<div class="topbar"><b>Changzhou, China</b> &nbsp;·&nbsp; Quotes within 24 hours, 7 days a week<span class="tbhide"> &nbsp;·&nbsp; FOB or DDP</span></div>
 
 <nav>
   <div class="wrap navin">
@@ -312,13 +319,17 @@ footer .brand .brandsub{color:#96b2a8}
     <div class="wrap heroin">
       <div>
         <div class="eyebrow">Custom flags · banners · table covers · displays</div>
-        <h1>Custom flags,<br>banners &amp; displays<br><em>— quoted in 24 hours.</em></h1>
-        <p class="lead">Owner-run from <strong>Changzhou, China</strong> — custom flags, printed banners, table covers, pop-up tents and trade-show displays for <strong>distributors, sign shops and event companies</strong>, made with partner factories we have worked with for years. Send your spec — get a like-for-like quote, a digital proof and a realistic lead time.</p>
+        <h1>Custom flags,<br>banners &amp; displays<br><em>— factory pricing.</em></h1>
+        <p class="lead">For <strong>distributors, sign shops and event companies</strong> — custom flags, printed banners, table covers, pop-up tents and trade-show displays, made in <strong>Changzhou, China</strong> with partner factories we have worked with for years. Send your spec; get a like-for-like quote, a digital proof and a realistic lead time.</p>
         <div class="actions">
           <a class="btn" href="#quote">Get a quote in 24h <span aria-hidden="true">↗</span></a>
           <a class="textlink" href="#products">See products <span aria-hidden="true">↓</span></a>
         </div>
-        <p class="fine">No account needed · FOB or DDP · Samples available</p>
+        <div class="promises">
+          <div class="prom"><b>Factory pricing</b><span>Like-for-like quote: FOB Shanghai/Ningbo or DDP to your door.</span></div>
+          <div class="prom"><b>24-hour replies</b><span>7 days a week, weekends included — answered by the owner.</span></div>
+          <div class="prom"><b>Remake or refund</b><span>Doesn't match the approved proof? Freight on us.</span></div>
+        </div>
       </div>
       <div class="heroart">
         <figure class="arch">
@@ -341,10 +352,10 @@ footer .brand .brandsub{color:#96b2a8}
   <!-- TRUST STRIP -->
   <div class="strip">
     <div class="wrap stripin">
-      <div><span class="check" aria-hidden="true">✓</span>Email answered within 24h, 7 days a week</div>
       <div><span class="check" aria-hidden="true">✓</span>Free digital proof before production</div>
-      <div><span class="check" aria-hidden="true">✓</span>FOB or DDP — your choice</div>
-      <div><span class="check" aria-hidden="true">✓</span>Same person from quote to delivery</div>
+      <div><span class="check" aria-hidden="true">✓</span>Samples available on request</div>
+      <div><span class="check" aria-hidden="true">✓</span>Photos of production on request</div>
+      <div><span class="check" aria-hidden="true">✓</span>12–13 hours ahead of New York</div>
     </div>
   </div>
 
